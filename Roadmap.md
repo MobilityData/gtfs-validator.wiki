@@ -4,38 +4,42 @@ We’d enjoy other contributors adding any major items or vision they want to wo
 - You're welcome to edit this wiki to add items, claim items, or show your interest.
 - If you're looking to contribute something more specific have a look at [contributing.md](https://github.com/MobilityData/gtfs-validator/blob/master/docs/CONTRIBUTING.md).
 
+***
+
 ## Features
 
 ### Test changes on all GTFS datasets
-- Need: ensure changes to Validator do not result in a large percentage of previously valid datasets to loose validity.
+- Need: Changes to Validator should not result many previously valid datasets loosing validity.
+- Feature: Run tests on a large number of expectedly valid datasets. MobilityData plan = leverage the Mobility Archives.
 - Stakeholders: Google suggested. MobilityData plans to implement Q2 2021.
 
-MobilityData plan to leverage the data in the Mobility Archives.
-
 ### "Profile" structure
-- Need: some consumers and regulatory bodies have requirements that go beyond the GTFS spec itself, these are useful for producers to know and test validity against.
+- Need: Consumers & regulatory bodies have requirements beyond the GTFS spec itself. Producers want test validity against these, too.
 - Feature: Allow rules that are not in the spec itself yet are required by various consumers or regulatory bodies. Validator users should be able to toggle to use their choice of additional rules beyond the core in-GTFS-spec rules.
 - Stakeholders: Google and Cal-ITP interested. MobilityData plans implement Q2 2021.
 
 ### Integration into mobility repositories
-- Need: data producers and consumers need to identity the validity of data as early as possible.
-- Feature: validator should run whenever data is published/ingested into data portals.
-- Stakeholders: Cal-ITP interested. MobilityData plans to start running validator on data going into the Mobility Archives as they are populated in Q2 2021.
+- Need: Validity of data should be determined as early as possible to make errors easier to fix.
+- Feature: Validator should run whenever data is published/ingested into data portals.
+- Stakeholders: Cal-ITP interested. MobilityData is populating the Mobility Archives in Q2 2021 and will start running Validator everything.
 
 ### Results UI
-- Need: a way for users to better understand content of the validation report.
+- Need: A way for users to better understand content of the validation report.
 - Feature: A web user interface that will present the content of the validation report.
 - Stakeholders: Cal-ITP and MobilityData interested.
+
+***
 
 ## Validation rules
 
 ### Disambiguate spec, review rules
-- Need: there is vague language in the GTFS specification leading to unclear validity in some cases.
-- Feature: clean up the spec, review existing validation rules accuracy according to updated spec.
+- Need: There is vague language in the GTFS specification leading to unclear validity in some cases.
+- Feature: Clean up the spec, review existing validation rules accuracy according to updated spec.
 - Stakeholders: MobilityData is working on spec clarifications (2021 Mar).
 
 ### Update to reflect GTFS extensions
-
-Areas needing rules: Pathways, Fares v2
+- Need: GTFS has been extended, validation of the additional concepts would help ease implementation.
+- Feature: Add rules for each extensions. Areas needing rules include Pathways, Fares v2.
+- Stakeholders: Cal-ITP and MobilityData interested.
 
 ### Validation against previous datasets
