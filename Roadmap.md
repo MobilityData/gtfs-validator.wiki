@@ -11,17 +11,23 @@ We’d enjoy other contributors adding any major items or vision they want to wo
 ### Test changes on all GTFS datasets
 - Need: Changes to Validator should not result many previously valid datasets loosing validity.
 - Feature: Run tests on a large number of expectedly valid datasets. MobilityData plan = leverage the Mobility Archives.
-- Stakeholders: Google suggested. MobilityData plans to implement Q2 2021.
+- Stakeholders: Google suggested.
+
+MobilityData implementing Q2 2021.
 
 ### "Profile" structure
 - Need: Consumers & regulatory bodies have requirements beyond the GTFS spec itself. Producers want test validity against these, too.
 - Feature: Allow rules that are not in the spec itself yet are required by various consumers or regulatory bodies. Validator users should be able to toggle to use their choice of additional rules beyond the core in-GTFS-spec rules.
-- Stakeholders: Google and Cal-ITP interested. MobilityData plans implement Q2 2021.
+- Stakeholders: Google and Cal-ITP interested.
+
+MobilityData implementing Q2 2021.
 
 ### Integration into mobility repositories
 - Need: Validity of data should be determined as early as possible to make errors easier to fix.
 - Feature: Validator should run whenever data is published/ingested into data portals.
-- Stakeholders: Cal-ITP interested. MobilityData is populating the Mobility Archives in Q2 2021 and will start running Validator everything.
+- Stakeholders: Cal-ITP interested.
+
+MobilityData is populating the Mobility Archives in Q2 2021 and will start running Validator everything.
 
 ### Results UI
 - Need: A way for users to better understand content of the validation report.
@@ -40,7 +46,9 @@ We’d enjoy other contributors adding any major items or vision they want to wo
 ### Disambiguate spec, review rules
 - Need: There is vague language in the GTFS specification leading to unclear validity in some cases.
 - Feature: Clean up the spec, review existing validation rules accuracy according to updated spec.
-- Stakeholders: MobilityData is working on spec clarifications (2021 Mar).
+- Stakeholders: Google, MobilityData.
+
+MobilityData is working on spec clarifications (2021 Mar).
 
 ### Update to reflect GTFS extensions
 - Need: GTFS has been extended, validation of the additional concepts would help ease implementation.
