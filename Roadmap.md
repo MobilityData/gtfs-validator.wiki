@@ -1,5 +1,3 @@
-# Canonical GTFS Validator Roadmap
-
 👋 As hosts of the Canonical GTFS Validator, [MobilityData](https://mobilitydata.org/), wanted a place share our big picture roadmap for the Validator going forward.
 
 We’d enjoy other contributors adding any major items or vision they want to work on or solve!
@@ -30,3 +28,14 @@ MobilityData plan to leverage the data in the Mobility Archives.
 - Stakeholders: Cal-ITP and MobilityData interested.
 
 ## Validation rules
+
+### Disambiguate spec, review rules
+- Need: there is vague language in the GTFS specification leading to unclear validity in some cases.
+- Feature: clean up the spec, review existing validation rules accuracy according to updated spec.
+- Stakeholders: MobilityData is working on spec clarifications (2021 Mar).
+
+### Update to reflect GTFS extensions
+
+Areas needing rules: Pathways, Fares v2
+
+### Validation against previous datasets
