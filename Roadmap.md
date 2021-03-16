@@ -1,7 +1,7 @@
 👋 As hosts of the Canonical GTFS Validator, [MobilityData](https://mobilitydata.org/), wanted a place share our big picture roadmap for the Canoncial GTFS Validator going forward.
 
 We’d enjoy other contributors adding any major items or vision they want to work on or solve!
-- You're welcome to edit this wiki to add items, claim items, or show your interest.
+- You're welcome to edit this wiki to add items, show your interest, or give visibility into your work.
 - If you're looking to contribute something more specific have a look at [contributing.md](https://github.com/MobilityData/gtfs-validator/blob/master/docs/CONTRIBUTING.md).
 
 ***
@@ -28,6 +28,11 @@ We’d enjoy other contributors adding any major items or vision they want to wo
 - Feature: A web user interface that will present the content of the validation report.
 - Stakeholders: Cal-ITP and MobilityData interested.
 
+### Local web UI
+- Need: Make a the Validator easily usable by anyone without a technical background. 
+- Feature: Web user interface that will allow users to use an online instance of the gtfs-validator without having to write a command line. 
+- Stakeholders: Cal-ITP interested.
+
 ***
 
 ## Validation rules
@@ -42,4 +47,12 @@ We’d enjoy other contributors adding any major items or vision they want to wo
 - Feature: Add rules for each extensions. Areas needing rules include Pathways, Fares v2.
 - Stakeholders: Cal-ITP and MobilityData interested.
 
+### GTFS Best Practices
+- Need: Show if the data is compliant with the Best Practices.
+- Feature: Add warnings to show if dataset is not complaint with Best Practices
+- Stakeholders: MobilityData interested.
+
 ### Validation against previous datasets
+- Need: Discover errors that may have occurred as a result of updating dataset.
+- Feature: Compare dataset to previous version. Flag if changes are widespread.
+- Stakeholders: Cal-ITP interested.
