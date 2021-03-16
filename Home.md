@@ -1,4 +1,4 @@
-# Canonical GTFS Validator roadmap
+# Canonical GTFS Validator Roadmap
 
 👋 As hosts of the Canonical GTFS Validator, [MobilityData](https://mobilitydata.org/), wanted a place share our big picture roadmap for the Validator going forward.
 
