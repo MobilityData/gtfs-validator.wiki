@@ -1,5 +1,3 @@
-## Features
-
 ### Test changes on all GTFS datasets
 - Need: ensure changes to Validator do not result in a large percentage of previously valid datasets to loose validity.
 - Stakeholders: Google suggested. MobilityData plans to implement Q2 2021.
