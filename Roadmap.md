@@ -27,7 +27,7 @@ MobilityData implementing Q2 2021.
 - Feature: Validator should run whenever data is published/ingested into data portals.
 - Stakeholders: Cal-ITP interested.
 
-MobilityData is populating the Mobility Archives in Q2 2021 and will start running Validator everything.
+MobilityData is populating the Mobility Archives in Q2 2021 and will start running Validator on every dataset.
 
 ### Results UI
 - Need: A way for users to better understand content of the validation report.
@@ -35,7 +35,7 @@ MobilityData is populating the Mobility Archives in Q2 2021 and will start runni
 - Stakeholders: Cal-ITP and MobilityData interested.
 
 ### Local web UI
-- Need: Make a the Validator easily usable by anyone without a technical background. 
+- Need: Make the Validator easily usable by anyone without a technical background. 
 - Feature: Web user interface that will allow users to use an online instance of the gtfs-validator without having to write a command line. 
 - Stakeholders: Cal-ITP interested.
 
