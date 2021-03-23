@@ -1,4 +1,4 @@
-👋. MobilityData created this space for you to see our big picture plans and to share yours.
+👋. MobilityData created this space for you to share your big picture plans and to see ours.
 
 This is meant to be a list of major features. More granular items (e.g. specific validation rules) are covered in [contributing.md](https://github.com/MobilityData/gtfs-validator/blob/master/docs/CONTRIBUTING.md).
 
