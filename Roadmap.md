@@ -1,6 +1,6 @@
 👋. MobilityData created this space for you to see our big picture plans and to share yours.
 
-This is meant to be a list of major features. More specific items (e.g. specific validation rules) are covered in [contributing.md](https://github.com/MobilityData/gtfs-validator/blob/master/docs/CONTRIBUTING.md).
+This is meant to be a list of major features. More granular items (e.g. specific validation rules) are covered in [contributing.md](https://github.com/MobilityData/gtfs-validator/blob/master/docs/CONTRIBUTING.md).
 
 Please [✏️  edit this page](https://github.com/MobilityData/gtfs-validator/wiki/Roadmap/_edit) to add your vision, interest, and work.
 
