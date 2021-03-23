@@ -1,10 +1,10 @@
-👋. MobilityData wanted to create this space for you to see our big picture plans and to share yours.
+👋. MobilityData created this space for you to see our big picture plans and to share yours.
 
 This is meant to be a list of major features. More specific items (e.g. specific validation rules) are covered in [contributing.md](https://github.com/MobilityData/gtfs-validator/blob/master/docs/CONTRIBUTING.md).
 
-✏️ Please [edit this page](https://github.com/MobilityData/gtfs-validator/wiki/Roadmap/_edit) to add your vision, interest, and work.
+Please [✏️  edit this page](https://github.com/MobilityData/gtfs-validator/wiki/Roadmap/_edit) to add your vision, interest, and work.
 
-List of main point of contacts re product roadmap:
+List of main point of contacts for the product roadmap:
 | Organization | Project owner |
 | ------------- | ------------- |
 | [MobilityData](https://github.com/cal-itp) | [@carlfredl](https://github.com/carlfredl) (product) |
@@ -66,7 +66,6 @@ List of main point of contacts re product roadmap:
 | 📅. | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
 | 2020 Q3 | Cal-ITP, MobilityData | Feature originated in vision discussion. |
-| 2021 Q2 | MobilityData | We are now populating the Mobility Archives. We will run Validator on every dataset.|
 
 ### Local web UI
 - Need: Make the Validator easily usable by anyone.
