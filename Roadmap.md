@@ -19,10 +19,10 @@ List of main point of contacts for the product roadmap:
 ### Disambiguate spec, review rules
 - Need: There is vague language in the GTFS specification leading to unclear validity in some cases.
 - Feature: Clean up the spec, review existing validation rules accuracy according to updated spec.
-- Stakeholders: Google, MobilityData.
 
 | 📅. | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
+| 2021 Q1 | Google, MobilityData | Ambiguity in language of GTFS flagged.|
 | 2021 Q2 | MobilityData | Working on clarifications in GTFS spec.|
 
 
