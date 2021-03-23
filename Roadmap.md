@@ -56,7 +56,7 @@ List of main point of contacts for the product roadmap:
 | 📅. | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
 | 2020 Q3 | Cal-ITP, MobilityData | Feature originated in vision discussion. |
-| 2021 Q2 | MobilityData | We are now populating the Mobility Archives. We will run Validator on every dataset.|
+| 2021 Q2 | MobilityData | We are now populating the Mobility Archives, will run Validator on every dataset.|
 
 
 ### Results UI
