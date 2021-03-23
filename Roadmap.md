@@ -1,4 +1,4 @@
-👋 As hosts of the Canonical GTFS Validator, [MobilityData](https://mobilitydata.org/) would like to share our big picture roadmap for the Canonical GTFS Validator going forward.
+👋. As hosts of the Canonical GTFS Validator, [MobilityData](https://mobilitydata.org/) would like to share our big picture roadmap for the Canonical GTFS Validator going forward.
 
 We invite other contributors to add any major items or vision they want to work on or solve!
 - You're welcome to edit this wiki to add items, show your interest, or give visibility into your work.
@@ -13,21 +13,28 @@ We invite other contributors to add any major items or vision they want to work 
 - Feature: Run tests on a large number of expectedly valid datasets. MobilityData plan = leverage the Mobility Archives.
 - Stakeholders: Google suggested.
 
-📅 MobilityData implementing Q2 2021.
+| 📅. | 👥 | 🛠️ |
+| ------------- | ------------- | ------------- |
+| 2021 Q2 | MobilityData | Implementation.|
 
 ### "Profile" structure
 - Need: Consumers & regulatory bodies have requirements beyond the GTFS spec itself. Producers want test validity against these, too.
 - Feature: Allow rules that are not in the spec itself yet but are required by various consumers or regulatory bodies. Validator users should be able to toggle to use their choice of additional rules beyond the core in-GTFS-spec rules.
 - Stakeholders: Google and Cal-ITP interested.
 
-📅 MobilityData implementing Q2 2021.
+| 📅. | 👥 | 🛠️ |
+| ------------- | ------------- | ------------- |
+| 2021 Q2 | MobilityData | Design & implementation.|
+
 
 ### Integration into mobility repositories
 - Need: Validity of data should be determined as early as possible to make errors easier to fix.
 - Feature: Validator should run whenever data is published/ingested into data portals.
 - Stakeholders: Cal-ITP interested.
 
-📅 MobilityData is populating the Mobility Archives in Q2 2021 and will start running Validator on every dataset.
+| 📅. | 👥 | 🛠️ |
+| ------------- | ------------- | ------------- |
+| 2021 Q2 | MobilityData | As we populate the Mobility Archives we will start running Validator on every dataset.|
 
 ### Results UI
 - Need: A way for users to better understand content of the validation report.
@@ -48,7 +55,9 @@ We invite other contributors to add any major items or vision they want to work 
 - Feature: Clean up the spec, review existing validation rules accuracy according to updated spec.
 - Stakeholders: Google, MobilityData.
 
-📅 MobilityData is working on spec clarifications (2021 Mar).
+| 📅. | 👥 | 🛠️ |
+| ------------- | ------------- | ------------- |
+| 2021 Q2 | MobilityData | Working on clarifications in GTFS spec.|
 
 ### Update to reflect GTFS extensions
 - Need: GTFS has been extended, validation of the additional concepts would help ease implementation.
