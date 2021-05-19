@@ -7,7 +7,7 @@ Please [✏️  edit this page](https://github.com/MobilityData/gtfs-validator/w
 List of main point of contacts for the product roadmap:
 | Organization | Project owner |
 | ------------- | ------------- |
-| [MobilityData](https://github.com/cal-itp) | [@Isabelle-Dr](https://github.com/Isabelle-Dr) (product) |
+| [MobilityData](https://github.com/cal-itp) | [@isabelle-dr](https://github.com/isabelle-dr) (product) |
 | [Cal-ITP](https://github.com/cal-itp) | [@e-lo](https://github.com/e-lo) |
 
 ***
