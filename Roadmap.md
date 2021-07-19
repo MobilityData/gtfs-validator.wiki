@@ -13,7 +13,7 @@ List of main point of contacts for the product roadmap:
 ***
 
 ## Backbone infrastructure
-🔒  MobilityData believes these items need tighter ownership to ensure stability. Please get in touch with [@carlfredl](https://github.com/carlfredl) to coordinate contribution.
+🔒  MobilityData believes these items need tighter ownership to ensure stability. Please get in touch with [@isabelle-dr](https://github.com/isabelle-dr) to coordinate contribution.
 
 
 ### Disambiguate spec, review rules
