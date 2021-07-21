@@ -22,8 +22,8 @@ List of main point of contacts for the product roadmap:
 
 | 📅. | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
-| 2021 Q1 | Google, MobilityData | Ambiguity in language of GTFS flagged.|
-| 2021 Q2 | MobilityData | Working on clarifications in GTFS spec.|
+| 2021 Q1 | Google, MobilityData | Ambiguity in the language of GTFS flagged.|
+| 2021 Q2 & Q3 | MobilityData | Working on reviewing the rules, adding rules that are missing, and clarifications in GTFS spec.|
 
 
 ### Evaluate changes on all GTFS datasets
@@ -33,7 +33,7 @@ List of main point of contacts for the product roadmap:
 | 📅. | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
 | 2021 Q1 | Google | Suggested feature.|
-| 2021 Q2 | MobilityData | Implementation work.|
+| 2021 Q2 & Q3 | MobilityData | Implementation work.|
 
 
 ### "Profile" structure
@@ -43,11 +43,10 @@ List of main point of contacts for the product roadmap:
 | 📅. | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
 | 2020 Q4 | Cal-ITP | Suggested feature.|
-| 2021 Q2 | MobilityData | Design & implementation.|
-
+| 2021 Q3 | MobilityData | Design & implementation.|
 
 ## Community features
-🤝  Features expected to allow larger autonomy by the open source community. It's recommended to check-in with others here if you're planning major work.
+🤝  Features expected to allow larger autonomy by the open-source community. It's recommended to check in with others here if you're planning major work.
 
 ### Integration into mobility repositories
 - Need: Validity of data should be determined as early as possible to make errors easier to fix.
@@ -56,8 +55,8 @@ List of main point of contacts for the product roadmap:
 | 📅. | 👥 | 🛠️ |
 | ------------- | ------------- | ------------- |
 | 2020 Q3 | Cal-ITP, MobilityData | Feature originated in vision discussion. |
-| 2021 Q2 | MobilityData | We are now populating the Mobility Archives, will run Validator on every dataset.|
-
+| 2021 Q2 | MobilityData | Populating the Mobility Archives|
+| 2021 Q3 | MobilityData | Run Validator on every dataset|
 
 ### Results UI
 - Need: A way for users to better understand content of the validation report.
