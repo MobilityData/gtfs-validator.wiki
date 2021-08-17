@@ -36,7 +36,7 @@ List of main point of contacts for the product roadmap:
 | 2021 Q2 & Q3 | MobilityData | Implementation work.|
 
 
-### "Profile" structure
+### Custom Validator feature
 - Need: Consumers & regulatory bodies have requirements beyond the GTFS spec itself. Producers want test validity against these, too.
 - Feature: Allow rules that are not in the spec itself yet but are required by various consumers or regulatory bodies. Validator users should be able to toggle to use their choice of additional rules beyond the core in-GTFS-spec rules.
 
