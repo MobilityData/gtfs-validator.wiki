@@ -1,6 +1,6 @@
 👋 We decided to move the high-level Roadmap to a Public Portal! We made this choice because it allows us to always share the latest version of it, to receive user feedback directly on the feature cards. This way, we made sure all user feedback is captured in the right place. 
 
-## 👉[**Link to the Roadmap**](https://portal.productboard.com/mobilitydata/7-transit-data-quality)
+👉[**Link to the Roadmap**](https://portal.productboard.com/mobilitydata/7-transit-data-quality)
 
 - At the end of each quarter, we allocate one week to plan for the next quarter. We will then populate a tab in the ProductBoard portal with the quarterly plan. 
 - You can then see the features moving to **IN PROGRESS**, and then **RELEASED** as we're moving forward in the quarter.
