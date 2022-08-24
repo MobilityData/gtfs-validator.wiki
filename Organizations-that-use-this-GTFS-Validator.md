@@ -3,5 +3,5 @@ Using the same validator allows them to collaborate more efficiently, which lead
 
 Sharing publicly that your organization is using this validator helps to make the case for using a shared tool. If your organization is using it and your name isn't on the list, please fill out [this form](https://forms.gle/fBNkeUKeoWxFS8yk7).
 
-### Organizations using this validator:
+### List of organizations using this validator
 - in progress
