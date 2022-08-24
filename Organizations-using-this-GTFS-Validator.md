@@ -5,7 +5,7 @@ Sharing publicly that your organization is using this validator helps to make th
 
 ### List of organizations using this validator
 - [Google Maps](https://www.google.com/maps)
-- [California Travel Integrated Project (Cal-ITP][https://dot.ca.gov/cal-itp]
+- [California Travel Integrated Project (Cal-ITP)](https://dot.ca.gov/cal-itp)
 - [Moovit](https://moovitapp.com/madrid-21/poi/en)
 - [Transit App](https://transitapp.com/)
 - [Metro Transit](https://www.metrotransit.org/trip-planner)
