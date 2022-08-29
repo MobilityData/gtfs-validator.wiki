@@ -5,11 +5,11 @@ Sharing publicly that your organization is using this validator not only will en
 If your organization isn't on the list, [ ➡️ please fill out this form](https://forms.gle/fBNkeUKeoWxFS8yk7) to add it, many thanks!
 
 ### List of organizations using this validator
-- [Google Maps](https://www.google.com/maps)
 - [California Travel Integrated Project (Cal-ITP)](https://dot.ca.gov/cal-itp)
-- [Moovit](https://moovitapp.com/madrid-21/poi/en)
-- [Transit App](https://transitapp.com/)
+- [Google Maps](https://www.google.com/maps)
 - [Metro Transit](https://www.metrotransit.org/trip-planner)
-- [Trillium Transit](https://trilliumtransit.com/)
+- [Moovit](https://moovitapp.com/madrid-21/poi/en)
 - [The routing company](https://theroutingcompany.com/)
+- [Transit App](https://transitapp.com/)
+- [Trillium Transit](https://trilliumtransit.com/)
 
