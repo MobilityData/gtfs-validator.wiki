@@ -5,9 +5,14 @@ Sharing publicly that your organization is using this validator not only will en
 If your organization isn't on the list, [ ➡️ please fill out this form](https://forms.gle/fBNkeUKeoWxFS8yk7) to add it, many thanks!
 
 ### List of organizations using this validator
+- [Actionfigure](https://actionfigure.ai/)
+- [Bay Area Rapid Transit](https://www.bart.gov/)
 - [California Travel Integrated Project (Cal-ITP)](https://dot.ca.gov/cal-itp)
+- [Data Transport](https://data-transport.org/)
 - [Google Maps](https://www.google.com/maps)
+- [Maryland Transit Administration](https://www.mta.maryland.gov/)
 - [Metro Transit](https://www.metrotransit.org/trip-planner)
+- [VIA Metropolitain Transit](https://www.viainfo.net/)
 - [Moovit](https://moovitapp.com/madrid-21/poi/en)
 - [The routing company](https://theroutingcompany.com/)
 - [Transit App](https://transitapp.com/)
