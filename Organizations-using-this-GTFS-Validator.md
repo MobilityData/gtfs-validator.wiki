@@ -18,6 +18,7 @@ If your organization isn't on the list, [ ➡️ please fill out this form](http
 - [Metro Transit](https://www.metrotransit.org/trip-planner)
 - [Moovit](https://moovitapp.com/madrid-21/poi/en)
 - [NaviLens](https://www.navilens.com/en/)
+- [Teralytics](https://www.teralytics.net/)
 - [The routing company](https://theroutingcompany.com)
 - [Transit App](https://transitapp.com)
 - [Trillium Transit](https://trilliumtransit.com)
