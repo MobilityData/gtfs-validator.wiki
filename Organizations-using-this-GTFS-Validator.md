@@ -7,7 +7,7 @@ If your organization isn't on the list, [ ➡️ please fill out this form](http
 ### List of organizations using this validator
 - [Actionfigure](https://actionfigure.ai)
 - [AMB Barcelona](https://www.amb.cat)
-- [Bay Area Rapid Transit](https://www.bart.gov)
+- [Bay Area Rapid Transit (BART)](https://www.bart.gov)
 - [California Travel Integrated Project (Cal-ITP)](https://dot.ca.gov/cal-itp)
 - [Data Transport](https://data-transport.org)
 - [enRoute](https://enroute.mobi/fr/)
