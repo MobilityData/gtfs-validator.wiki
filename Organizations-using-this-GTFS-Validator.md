@@ -15,6 +15,7 @@ If your organization isn't on the list, [ ➡️ please fill out this form](http
 - [enrouteQ](https://www.enrouteq.com/)
 - [Google Maps](https://www.google.com/maps)
 - [GTFS Belgium](https://gtfs.be/)
+- [IBI Group](https://www.ibigroup.com/)
 - [ITO World](https://www.itoworld.com/)
 - [Lawrence Berkeley National Laboratory](https://www.lbl.gov/)
 - [Maryland Transit Administration](https://www.mta.maryland.gov)
