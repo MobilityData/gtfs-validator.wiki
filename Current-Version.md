@@ -1,5 +1,5 @@
 This file determines the latest version of the validator app.  Users of the app will be advised to upgrade if their local version does not match.
 
 ```
-version=4.0.0
+version=4.1.0
 ```
