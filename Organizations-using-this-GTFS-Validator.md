@@ -24,6 +24,7 @@ If your organization isn't on the list, [ ➡️ please fill out this form](http
 - [Moovit](https://moovitapp.com/madrid-21/poi/en)
 - [NaviLens](https://www.navilens.com/en/)
 - [Pocatello Regional Transit](https://pocatellotransit.com/)
+- [RideAmigos](https://rideamigos.com/)
 - [San Francisco Municipal Transportation Agency](sfmta.com)
 - [Skedgo](https://skedgo.com/)
 - [Sound Transit](https://www.soundtransit.org/)
