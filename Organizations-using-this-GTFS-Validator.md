@@ -14,6 +14,7 @@ If your organization isn't on the list, [ ➡️ please fill out this form](http
 - [DigitalTransport4Africa](https://digitaltransport4africa.org/)
 - [enRoute](https://enroute.mobi/fr/)
 - [enrouteQ](https://www.enrouteq.com/)
+- [GMV](http://gmvsync.com/)
 - [Google Maps](https://www.google.com/maps)
 - [GTFS Belgium](https://gtfs.be/)
 - [IBI Group](https://www.ibigroup.com/)
