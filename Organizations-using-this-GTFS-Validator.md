@@ -8,7 +8,7 @@ If your organization isn't on the list, [ ➡️ please fill out this form](http
 - [Actionfigure](https://actionfigure.ai)
 - [AMB Barcelona](https://www.amb.cat)
 - [Bay Area Rapid Transit (BART)](https://www.bart.gov)
-- [California Travel Integrated Project (Cal-ITP)](https://dot.ca.gov/cal-itp)
+- [California Travel Integrated Project (Cal-ITP)](https://www.calitp.org/)
 - [ConSysTec](https://www.consystec.com/)
 - [Data Transport](https://data-transport.org)
 - [DigitalTransport4Africa](https://digitaltransport4africa.org/)
