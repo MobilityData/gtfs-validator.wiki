@@ -18,6 +18,7 @@ If your organization isn't on the list, [ ➡️ please fill out this form](http
 - [GMV](http://gmvsync.com/)
 - [Google Maps](https://www.google.com/maps)
 - [GTFS Belgium](https://gtfs.be/)
+- [Hillsborough Area Regional Transit](https://www.gohart.org/)
 - [IBI Group](https://www.ibigroup.com/)
 - [ITO World](https://www.itoworld.com/)
 - [LA Metro](https://www.metro.net/)
