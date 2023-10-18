@@ -28,6 +28,7 @@ If your organization isn't on the list, [ ➡️ please fill out this form](http
 - [MonTransit](https://play.google.com/store/apps/details?id=org.mtransit.android&hl=en_US)
 - [Moovit](https://moovitapp.com/madrid-21/poi/en)
 - [NaviLens](https://www.navilens.com/en/)
+- [NVBW](https://www.nvbw.de/)
 - [Pocatello Regional Transit](https://pocatellotransit.com/)
 - [RideAmigos](https://rideamigos.com/)
 - [San Francisco Municipal Transportation Agency](sfmta.com)
