@@ -21,6 +21,7 @@ If your organization isn't on the list, [ ➡️ please fill out this form](http
 - [Hillsborough Area Regional Transit](https://www.gohart.org/)
 - [IBI Group](https://www.ibigroup.com/)
 - [ITO World](https://www.itoworld.com/)
+- [Japan Bus Information Association](https://www.busdata.or.jp/)
 - [LA Metro](https://www.metro.net/)
 - [Lawrence Berkeley National Laboratory](https://www.lbl.gov/)
 - [Maryland Transit Administration](https://www.mta.maryland.gov)
