@@ -20,6 +20,7 @@ If your organization isn't on the list, [ ➡️ please fill out this form](http
 - [GTFS Belgium](https://gtfs.be/)
 - [Hillsborough Area Regional Transit](https://www.gohart.org/)
 - [IBI Group](https://www.ibigroup.com/)
+- [Interessengemeinschaft Preßnitztalbahn e. V.](https://www.pressnitztalbahn.de/)
 - [ITO World](https://www.itoworld.com/)
 - [Japan Bus Information Association](https://www.busdata.or.jp/)
 - [LA Metro](https://www.metro.net/)
