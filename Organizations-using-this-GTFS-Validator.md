@@ -33,6 +33,7 @@ If your organization isn't on the list, [ ➡️ please fill out this form](http
 - [Massachusetts Bay Transportation Authority](https://www.mbta.com/)
 - [MENTZ GmbH](https://mentz.net/)
 - [Metro Transit](https://www.metrotransit.org/trip-planner)
+- [MOTIS](https://motis-project.de/)
 - [MonTransit](https://play.google.com/store/apps/details?id=org.mtransit.android&hl=en_US)
 - [Moovit](https://moovitapp.com/madrid-21/poi/en)
 - [NaviLens](https://www.navilens.com/en/)
