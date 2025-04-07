@@ -49,6 +49,7 @@ If your organization isn't on the list, [ ➡️ please fill out this form](http
 - [The routing company](https://theroutingcompany.com)
 - [Transit App](https://transitapp.com)
 - [TranSIGHT](https://transsight.com/)
+- [Transport for Cairo](https://transportforcairo.com/)
 - [Trillium Transit](https://trilliumtransit.com)
 - [TriMet](https://trimet.org/home/)
 - [Via](https://ridewithvia.com/)
