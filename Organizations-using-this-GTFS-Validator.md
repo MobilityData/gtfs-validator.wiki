@@ -18,6 +18,7 @@ If your organization isn't on the list, [ ➡️ please fill out this form](http
 - [Distribusion Technologies GmbH](https://www.distribusion.com/)
 - [enRoute](https://enroute.mobi/fr/)
 - [enrouteQ](https://www.enrouteq.com/)
+- [Entur](https://entur.no/)
 - [GMV](http://gmvsync.com/)
 - [Google Maps](https://www.google.com/maps)
 - [GTFS Belgium](https://gtfs.be/)
