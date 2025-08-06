@@ -49,6 +49,7 @@ If your organization isn't on the list, [ ➡️ please fill out this form](http
 - [Skedgo](https://skedgo.com/)
 - [Sound Transit](https://www.soundtransit.org/)
 - [Southwest Ohio Regional Transit Authority - Metro](http://go-metro.com/)
+- [Statistics Canada](https://www.statcan.gc.ca/en/start)
 - [Teralytics](https://www.teralytics.net/)
 - [The routing company](https://theroutingcompany.com)
 - [Transit App](https://transitapp.com)
