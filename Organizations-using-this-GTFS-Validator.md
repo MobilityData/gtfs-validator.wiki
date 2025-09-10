@@ -46,7 +46,7 @@ If your organization isn't on the list, [ ➡️ please fill out this form](http
 - [Public Transportation Open Data Center](https://www.odpt.org/en)
 - [RideAmigos](https://rideamigos.com/)
 - [San Francisco Municipal Transportation Agency](sfmta.com)
-- [Systemaufgaben Kundeninformation (SKI+)](https://www.oev-info.ch/de/organisation/systemaufgaben-kundeninformation-ski)
+- [Systemaufgaben Kundeninformation (SKI+)](https://opentransportdata.swiss/en/)
 - [Skedgo](https://skedgo.com/)
 - [Sound Transit](https://www.soundtransit.org/)
 - [Southwest Ohio Regional Transit Authority - Metro](http://go-metro.com/)
