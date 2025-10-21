@@ -47,6 +47,7 @@ If your organization isn't on the list, [ ➡️ please fill out this form](http
 - [Public Transportation Open Data Center](https://www.odpt.org/en)
 - [RideAmigos](https://rideamigos.com/)
 - [San Francisco Municipal Transportation Agency](sfmta.com)
+- [STIB-MIVB](https://www.stib-mivb.be/)
 - [Systemaufgaben Kundeninformation (SKI+)](https://opentransportdata.swiss/en/)
 - [Skedgo](https://skedgo.com/)
 - [Sound Transit](https://www.soundtransit.org/)
